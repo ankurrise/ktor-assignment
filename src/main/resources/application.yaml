@@ -1,0 +1,11 @@
+ktor:
+    application:
+        modules:
+            - com.example.ApplicationKt.module
+    deployment:
+        port: 8080
+storage:
+    driverClassName: "org.postgresql.Driver"
+    jdbcURL: ${JDBC_URL:-"jdbc:postgresql://localhost:5432/ktor_tutorial_db"}
+    user: "ktor_assignment_user"
+    password: "ktor_assignment_pwd"
